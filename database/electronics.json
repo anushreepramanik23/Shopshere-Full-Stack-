@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Apple iPhone 16 Pro",
+    "description": "Apple flagship smartphone with A18 Pro chip and 256GB storage.",
+    "price": 129999,
+    "category": "Electronics",
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+  },
+  {
+    "name": "Samsung Galaxy S25 Ultra",
+    "description": "Premium Android smartphone with AI camera and Snapdragon processor.",
+    "price": 119999,
+    "category": "Electronics",
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97"
+  },
+  {
+    "name": "OnePlus 13",
+    "description": "Fast flagship smartphone with AMOLED display and Hasselblad camera.",
+    "price": 69999,
+    "category": "Electronics",
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505"
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading wireless noise cancelling headphones.",
+    "price": 29999,
+    "category": "Electronics",
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+  },
+  {
+    "name": "Apple AirPods Pro 2",
+    "description": "True wireless earbuds with active noise cancellation.",
+    "price": 24999,
+    "category": "Electronics",
+    "stock": 35,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f37"
+  },
+  {
+    "name": "Samsung Galaxy Buds 3 Pro",
+    "description": "Premium wireless earbuds with immersive audio.",
+    "price": 17999,
+    "category": "Electronics",
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1606400082777-ef05f3c5cde2"
+  },
+  {
+    "name": "Sony PlayStation 5",
+    "description": "Next-generation gaming console with ultra-fast SSD.",
+    "price": 54990,
+    "category": "Electronics",
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db"
+  },
+  {
+    "name": "Xbox Series X",
+    "description": "Powerful gaming console with 1TB SSD storage.",
+    "price": 52999,
+    "category": "Electronics",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d"
+  },
+  {
+    "name": "JBL Flip 6",
+    "description": "Portable waterproof Bluetooth speaker with deep bass.",
+    "price": 10999,
+    "category": "Electronics",
+    "stock": 28,
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab"
+  },
+  {
+    "name": "Amazon Echo Dot 5",
+    "description": "Smart speaker with Alexa voice assistant.",
+    "price": 5499,
+    "category": "Electronics",
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1543512214-318c7553f230"
+  }
+]
